@@ -25,8 +25,8 @@ export const metadata: Metadata = {
   description:
     "LiinksIQ is the AI-powered link-in-bio that captures leads, tracks analytics, and tells you exactly what to change to convert more.",
   icons: {
-    icon: "/logo.png",
-    apple: "/logo.png",
+    icon: "/liinksiq_primary_logo_transparent.png",
+    apple: "/liinksiq_primary_logo_transparent.png",
   },
 };
 

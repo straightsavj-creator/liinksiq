@@ -15,7 +15,7 @@ export default function Logo({ size = 36, href = "/", showTagline = false }: Log
 
   const inner = (
     <Image
-      src="/logo.png"
+      src="/liinksiq_primary_logo_transparent.png"
       alt="LiinksIQ"
       height={showTagline ? size * 1.4 : size}
       width={Math.round(width)}
