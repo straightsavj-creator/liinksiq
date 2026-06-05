@@ -40,7 +40,7 @@ function LandingNav() {
   return (
     <div style={{ position: "sticky", top: 0, zIndex: 50, transition: "background .3s, border-color .3s", background: scrolled ? "rgba(8,9,12,.78)" : "transparent", backdropFilter: scrolled ? "blur(16px)" : "none", borderBottom: scrolled ? "1px solid var(--hair)" : "1px solid transparent" }}>
       <div className="container" style={{ height: 70, display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-        <Logo size={30} />
+        <Logo size={40} />
         <div className="row gap-6 lp-navlinks" style={{ fontSize: 14.5, color: "var(--tx-2)", fontWeight: 500 }}>
           {["Features","AI","Templates","Pricing","FAQ"].map(x => (
             <a key={x} href={`#${x.toLowerCase()}`} style={{ transition: "color .15s" }}

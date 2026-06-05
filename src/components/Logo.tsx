@@ -1,68 +1,28 @@
 "use client";
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 
 interface LogoProps {
-  size?: number;
+  size?: number;  // controls height in px
   href?: string;
+  showTagline?: boolean;
 }
 
-export default function Logo({ size = 30, href = "/" }: LogoProps) {
+export default function Logo({ size = 36, href = "/", showTagline = false }: LogoProps) {
+  // Width is calculated to maintain the logo's aspect ratio (~4:1 without tagline, ~3:1 with)
+  const width = showTagline ? size * 5 : size * 3.8;
+
   const inner = (
-    <div className="row gap-3" style={{ alignItems: "center", cursor: "pointer" }}>
-      <div
-        style={{
-          width: size,
-          height: size,
-          borderRadius: size * 0.3,
-          background: "linear-gradient(150deg, var(--blue-2), var(--blue))",
-          display: "flex",
-          alignItems: "center",
-          justifyContent: "center",
-          boxShadow:
-            "0 6px 18px -6px rgba(62,116,255,.9), inset 0 1px 0 rgba(255,255,255,.4)",
-          position: "relative",
-          flex: "none",
-        }}
-      >
-        <svg
-          width={size * 0.58}
-          height={size * 0.58}
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="#fff"
-          strokeWidth="2.4"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-        >
-          <path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z" fill="#fff" stroke="none" />
-        </svg>
-        <span
-          style={{
-            position: "absolute",
-            right: -2,
-            bottom: -2,
-            width: size * 0.26,
-            height: size * 0.26,
-            borderRadius: "50%",
-            background: "var(--green)",
-            border: "2px solid var(--bg)",
-            boxShadow: "0 0 8px var(--green)",
-          }}
-        />
-      </div>
-      <span
-        style={{
-          fontFamily: "var(--font-head)",
-          fontWeight: 700,
-          fontSize: size * 0.62,
-          letterSpacing: "-.03em",
-        }}
-      >
-        Link<span style={{ color: "var(--blue-2)" }}>IQ</span>
-      </span>
-    </div>
+    <Image
+      src="/logo.png"
+      alt="LiinksIQ"
+      height={showTagline ? size * 1.4 : size}
+      width={Math.round(width)}
+      style={{ objectFit: "contain", display: "block" }}
+      priority
+    />
   );
 
-  return <Link href={href}>{inner}</Link>;
+  return <Link href={href} style={{ display: "inline-flex", alignItems: "center", textDecoration: "none" }}>{inner}</Link>;
 }

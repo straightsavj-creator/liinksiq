@@ -21,9 +21,13 @@ const spaceMono = Space_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "LinkIQ — AI-powered link-in-bio",
+  title: "LiinksIQ — Turn followers into customers",
   description:
-    "Turn your bio link into a smart sales page. AI-optimized links, lead capture, analytics, and more.",
+    "LiinksIQ is the AI-powered link-in-bio that captures leads, tracks analytics, and tells you exactly what to change to convert more.",
+  icons: {
+    icon: "/logo.png",
+    apple: "/logo.png",
+  },
 };
 
 export default function RootLayout({
