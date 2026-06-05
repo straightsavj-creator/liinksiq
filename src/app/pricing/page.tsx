@@ -60,7 +60,7 @@ export default function PricingPage() {
       {/* nav */}
       <nav style={{ position: "sticky", top: 0, zIndex: 50, borderBottom: "1px solid var(--hair)", background: "rgba(8,9,12,.8)", backdropFilter: "blur(16px)" }}>
         <div className="container" style={{ height: 64, display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-          <Logo size={28} />
+          <Logo size={56} />
           <div className="row gap-3">
             <Link href="/login" className="btn btn-quiet btn-sm">Log in</Link>
             <Link href="/signup" className="btn btn-primary btn-sm">Start Free <Icon name="arrow" /></Link>

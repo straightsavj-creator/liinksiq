@@ -62,7 +62,7 @@ function LoginForm() {
     <div style={{ minHeight: "100vh", display: "flex", alignItems: "center", justifyContent: "center", padding: 24 }}>
       <div className="bg-aura" />
       <div style={{ position: "relative", zIndex: 1, width: "100%", maxWidth: 420 }}>
-        <div style={{ textAlign: "center", marginBottom: 32 }}><Logo size={32} href="/" /></div>
+        <div style={{ textAlign: "center", marginBottom: 32 }}><Logo size={60} href="/" /></div>
 
         {!SUPABASE_CONFIGURED && (
           <div style={{ marginBottom: 16, padding: "10px 14px", borderRadius: 10, background: "rgba(255,182,72,.1)", border: "1px solid rgba(255,182,72,.3)", fontSize: 12.5, color: "var(--amber)", textAlign: "center" }}>

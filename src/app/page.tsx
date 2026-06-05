@@ -40,7 +40,7 @@ function LandingNav() {
   return (
     <div style={{ position: "sticky", top: 0, zIndex: 50, transition: "background .3s, border-color .3s", background: scrolled ? "rgba(8,9,12,.78)" : "transparent", backdropFilter: scrolled ? "blur(16px)" : "none", borderBottom: scrolled ? "1px solid var(--hair)" : "1px solid transparent" }}>
       <div className="container" style={{ height: 70, display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-        <Logo size={40} />
+        <Logo size={72} />
         <div className="row gap-6 lp-navlinks" style={{ fontSize: 14.5, color: "var(--tx-2)", fontWeight: 500 }}>
           {["Features","AI","Templates","Pricing","FAQ"].map(x => (
             <a key={x} href={`#${x.toLowerCase()}`} style={{ transition: "color .15s" }}
@@ -499,7 +499,7 @@ function Footer() {
     <footer style={{ borderTop: "1px solid var(--hair)", padding: "54px 0 40px" }}>
       <div className="container footer-grid" style={{ display: "grid", gridTemplateColumns: "1.5fr repeat(4, 1fr)", gap: 30 }}>
         <div>
-          <Logo size={28} />
+          <Logo size={52} />
           <p style={{ fontSize: 13.5, color: "var(--tx-2)", marginTop: 16, maxWidth: 240, lineHeight: 1.5 }}>Your AI-powered link-in-bio that turns followers into customers.</p>
           <div className="chip" style={{ marginTop: 18 }}><span className="dot" /> All systems operational</div>
         </div>

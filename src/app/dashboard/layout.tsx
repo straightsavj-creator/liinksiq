@@ -37,7 +37,7 @@ function Sidebar() {
       }}
     >
       <div style={{ padding: "4px 8px 18px" }} className="sidebar-logo">
-        <Logo size={28} href="/dashboard" />
+        <Logo size={56} href="/dashboard" />
       </div>
       <div style={{ display: "flex", flexDirection: "column", gap: 3 }}>
         {NAV.map((it) => {

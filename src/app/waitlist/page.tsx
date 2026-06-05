@@ -117,7 +117,7 @@ export default function WaitlistPage() {
 
       {/* Nav */}
       <nav style={{ position: "relative", zIndex: 10, height: 68, display: "flex", alignItems: "center", justifyContent: "space-between", padding: "0 clamp(20px, 5vw, 48px)", borderBottom: "1px solid var(--hair)" }}>
-        <Logo size={28} href="/" />
+        <Logo size={56} href="/" />
         <div className="row gap-3">
           <Link href="/login"  className="btn btn-quiet btn-sm">Log in</Link>
           <Link href="/signup" className="btn btn-ghost btn-sm">Sign up free</Link>
@@ -304,7 +304,7 @@ export default function WaitlistPage() {
 
         {/* Footer */}
         <div style={{ marginTop: 72, display: "flex", alignItems: "center", gap: 20, fontSize: 13, color: "var(--tx-4)", flexWrap: "wrap", justifyContent: "center" }}>
-          <Logo size={18} />
+          <Logo size={40} />
           <span>·</span>
           <Link href="/" style={{ color: "var(--tx-4)", textDecoration: "none" }}>Home</Link>
           <Link href="/pricing" style={{ color: "var(--tx-4)", textDecoration: "none" }}>Pricing</Link>

@@ -73,7 +73,7 @@ export default function SignupPage() {
       <div style={{ minHeight: "100vh", display: "flex", alignItems: "center", justifyContent: "center", padding: 24 }}>
         <div className="bg-aura" />
         <div style={{ position: "relative", zIndex: 1, width: "100%", maxWidth: 420, textAlign: "center" }}>
-          <Logo size={32} href="/" />
+          <Logo size={60} href="/" />
           <div className="glass" style={{ padding: 40, borderRadius: "var(--r-xl)", marginTop: 32 }}>
             <div style={{ width: 56, height: 56, borderRadius: "50%", background: "rgba(52,232,158,.15)", border: "1px solid rgba(52,232,158,.3)", display: "flex", alignItems: "center", justifyContent: "center", margin: "0 auto 20px", color: "var(--green)" }}>
               <Icon name="mail" size={24} />
@@ -93,7 +93,7 @@ export default function SignupPage() {
     <div style={{ minHeight: "100vh", display: "flex", alignItems: "center", justifyContent: "center", padding: 24 }}>
       <div className="bg-aura" />
       <div style={{ position: "relative", zIndex: 1, width: "100%", maxWidth: 440 }}>
-        <div style={{ textAlign: "center", marginBottom: 32 }}><Logo size={32} href="/" /></div>
+        <div style={{ textAlign: "center", marginBottom: 32 }}><Logo size={60} href="/" /></div>
 
         {!SUPABASE_CONFIGURED && (
           <div style={{ marginBottom: 16, padding: "10px 14px", borderRadius: 10, background: "rgba(255,182,72,.1)", border: "1px solid rgba(255,182,72,.3)", fontSize: 12.5, color: "var(--amber)", textAlign: "center" }}>
